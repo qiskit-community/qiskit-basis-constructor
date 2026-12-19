@@ -11,13 +11,13 @@
 # that they have been altered from the originals.
 
 __all__ = [
-    "standard_equivalence_library",
+    "DEFAULT_EQUIVALENCE_LIBRARY",
     "BasisConstructor",
     "BasisConstructorError",
     "BasisConstructorPlugin",
     "GateCount",
     "LogFidelity",
-    "DEFAULT_EQUIVALENCE_LIBRARY",
+    "standard_equivalence_library",
 ]
 __version__ = "0.1.0"
 
