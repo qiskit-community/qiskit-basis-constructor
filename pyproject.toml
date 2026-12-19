@@ -7,7 +7,6 @@ authors = [
 classifiers = [
     "Intended Audience :: Developers",
     "Intended Audience :: Science/Research",
-    "License :: OSI Approved :: Apache Software License",
     "Topic :: Scientific/Engineering",
 ]
 dependencies = [
@@ -16,7 +15,8 @@ dependencies = [
 ]
 description = "Translation plugin for the Qiskit transpiler based on a graph-search construction of the source basis from the target."
 dynamic = ["version"]
-license.file = "LICENSE.txt"
+license = "Apache-2.0"
+license-files = ["LICENSE.txt"]
 readme = { file = "README.md", content-type = "text/markdown" }
 requires-python = ">=3.9"
 
@@ -24,7 +24,7 @@ requires-python = ">=3.9"
 constructor-beta = "qiskit_basis_constructor:BasisConstructorPlugin"
 
 [build-system]
-requires = ["hatchling"]
+requires = ["hatchling>=1.27.0"]
 build-backend = "hatchling.build"
 
 [tool.hatch]
